@@ -1,0 +1,26 @@
+
+.homeContainer {
+  background: #181818;
+  min-height: 100vh;
+  color: #fff;
+  padding: 0.5rem;
+  width: 100vw;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+
+.videoGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+
+  @media (min-width: 601px) {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+}

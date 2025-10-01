@@ -1,0 +1,172 @@
+.videoPageContainer {
+  display: flex;
+  flex-direction: column;
+  background: #181818;
+  min-height: 100vh;
+  color: #fff;
+  font-family: 'Roboto', Arial, sans-serif;
+  padding: 0.5rem;
+
+  @media (min-width: 601px) {
+    flex-direction: row;
+    padding: 0;
+  }
+}
+
+.mainContent {
+  width: 100%;
+  padding: 0.5rem 0 0.5rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  @media (min-width: 601px) {
+    flex: 3;
+    padding: 2rem;
+    align-items: center;
+    width: auto;
+  }
+}
+
+.videoInfo {
+  width: 100%;
+
+  h2 {
+    align-self: self-start;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #fff;
+  }
+
+  p {
+    font-size: 1rem;
+    color: #ccc;
+  }
+}
+
+.nextButton {
+  background: #ff0000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.2s;
+
+  &:hover {
+    background: #e60000;
+  }
+
+  @media (max-width: 600px) {
+    padding: 0.3rem 0.7rem;
+    font-size: 0.95rem;
+    border-radius: 4px;
+  }
+}
+
+.sidebar {
+  width: 100vw;
+  background: #232323;
+  padding: 0.5rem 0.2rem;
+  border-top: 1px solid #333;
+  min-width: 0;
+  max-width: 100vw;
+
+  @media (min-width: 601px) {
+    flex: 1;
+    padding: 2rem 1rem;
+    border-left: 1px solid #333;
+    border-top: none;
+    min-width: 320px;
+    max-width: 400px;
+    width: auto;
+  }
+}
+
+.suggestedVideo {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 0.4rem;
+  transition: background 0.2s;
+
+  &:hover {
+    background: #333;
+  }
+
+  img {
+    width: 48px;
+    height: 28px;
+    object-fit: cover;
+    border-radius: 3px;
+
+    @media (min-width: 601px) {
+      width: 64px;
+      height: 36px;
+      border-radius: 4px;
+    }
+  }
+}
+
+/* YouTube-like video player container */
+.playerWrapper {
+  position: relative;
+  width: 100vw;
+  max-width: 100vw;
+  aspect-ratio: 16/9;
+  background: #000;
+  border-radius: 0;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.6);
+  overflow: hidden;
+  margin-bottom: 1rem;
+
+  @media (min-width: 601px) {
+    max-width: 960px;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+  }
+}
+
+.videoTitle {
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.channelInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 1.2rem;
+  color: #aaa;
+  font-size: 1rem;
+}
+
+.playerOverlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0 1.5rem 1.2rem 1.5rem;
+  background: linear-gradient(0deg, rgba(24,24,24,0.95) 80%, rgba(24,24,24,0.0) 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  z-index: 2;
+  opacity: 1;
+  transition: opacity 0.3s;
+}
+
+.hideOverlay {
+  opacity: 0;
+  pointer-events: none;
+}
+
+// Removed .responsive class, all responsiveness is now handled by mobile-first and media queries above

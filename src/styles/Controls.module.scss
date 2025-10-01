@@ -1,0 +1,102 @@
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 0.7rem 0.5rem 0.2rem 0.5rem;
+  background: rgba(24,24,24,0.95);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  position: relative;
+  z-index: 3;
+}
+
+.button {
+  background: #232323;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  &:hover {
+    background: #444;
+  }
+  &:active {
+    background: #ff0000;
+    color: #fff;
+  }
+}
+
+.timeline {
+  flex: 1;
+  accent-color: #ff0000;
+  height: 4px;
+  border-radius: 2px;
+  background: #333;
+  margin: 0 0.7rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+}
+
+.time {
+  font-size: 0.95rem;
+  color: #fff;
+  min-width: 60px;
+  text-align: center;
+}
+
+.volume {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.fullscreen {
+  margin-left: 0.7rem;
+}
+
+.settings {
+  margin-left: 0.7rem;
+}
+
+.next {
+  margin-left: 0.7rem;
+  background: #ff0000;
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  &:hover {
+    background: #e60000;
+  }
+}
+
+@media (max-width: 600px) {
+  .controls {
+    gap: 0.5rem;
+    padding: 0.3rem 0.2rem;
+    margin-top: 0.5rem;
+  }
+  .button {
+    padding: 0.3rem 0.7rem;
+    font-size: 0.95rem;
+    border-radius: 4px;
+  }
+  .timeline {
+    height: 3px;
+    margin: 0 0.2rem;
+  }
+  .time {
+    font-size: 0.85rem;
+    min-width: 40px;
+  }
+}

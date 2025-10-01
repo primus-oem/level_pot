@@ -1,0 +1,40 @@
+.navbar {
+  background: #181818;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.menu {
+  display: flex;
+  gap: 2rem;
+}
+.menuItem {
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.menuItem:hover {
+  color: #ff0000;
+}
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0.7rem 1rem;
+  }
+  .logo {
+    font-size: 1.1rem;
+  }
+  .menu {
+    gap: 1rem;
+  }
+  .menuItem {
+    font-size: 1rem;
+  }
+}
